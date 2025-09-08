@@ -48,7 +48,6 @@ We compare the performance of **Linear Regression** and **Random Forest Regresso
 ## 📈 Visualization
 
 ### Actual vs Predicted House Values
-![Model Comparison](4da8c6d9-5ac6-4ba8-9eb1-542bab7e980a.png)
 
 - **Linear Regression:** Struggles with high-priced houses, underestimates values.  
 - **Random Forest:** Predictions are closer to the diagonal (ideal line), showing better accuracy.  
